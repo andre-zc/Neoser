@@ -189,14 +189,14 @@ export default function HomePage() {
     {
       day: "20",
       month: "Ene 2026",
-      title: "La Historia de NeoSer: 5 Años Transformando Vidas",
+      title: "La Historia de NeoSer: 9 Años Transformando Vidas",
       desc: "Desde un sueño compartido hasta convertirnos en referentes de la maternidad humanizada en Lambayeque. Conoce nuestra historia.",
       icon: Heart,
       img: "/assets/noticia-historia-neoser.png",
       logo: false,
       full: [
         "Lo que comenzó como un sueño compartido entre la Obsta. Diana Silva Mejía y el Dr. Luis Chacaliaza, hoy es una realidad que ha acompañado a cientos de familias en su camino hacia la maternidad.",
-        "En cinco años, NeoSer se ha convertido en un referente de la maternidad y medicina humanizada en Lambayeque, formando a más de 1,000 profesionales y acompañando más de 500 nacimientos respetados.",
+        "En nueve años, NeoSer se ha convertido en un referente de la maternidad y medicina humanizada en Lambayeque, formando a más de 1,000 profesionales y acompañando más de 500 nacimientos respetados.",
         "Nuestra historia es la de cada mujer escuchada, cada pareja acompañada y cada bebé recibido con amor. Porque nacer y vivir con amor cambia el mundo, seguimos creciendo para llegar a más familias.",
       ],
     },
